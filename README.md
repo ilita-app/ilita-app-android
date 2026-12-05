@@ -7,6 +7,11 @@
 
 This repository contains Android application sources of i2pd
 
+Question: what is this release 3.0.0 from @r4sas https://github.com/PurpleI2P/i2pd-android-legacy/releases/3.0.0 ?
+
+Answer by @orignal: without LLMs used
+
+
 [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
      alt="Get it on F-Droid"
      height="80">](https://f-droid.org/packages/org.purplei2p.i2pd/)
