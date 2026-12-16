@@ -1,7 +1,7 @@
-[![GitHub release](https://img.shields.io/github/release/PurpleI2P/i2pd-android-legacy.svg?label=latest%20release)](https://github.com/PurpleI2P/i2pd-android-legacy/releases/latest)
-[![License](https://img.shields.io/github/license/PurpleI2P/i2pd-android-legacy.svg)](https://github.com/PurpleI2P/i2pd-android-legacy/blob/openssl/LICENSE)
-[![Android CI](https://github.com/PurpleI2P/i2pd-android-legacy/actions/workflows/android.yml/badge.svg)](https://github.com/PurpleI2P/i2pd-android-legacy/actions/workflows/android.yml)
-[![Downloads](https://img.shields.io/github/downloads/PurpleI2P/i2pd-android-legacy/total.svg)]()
+[![GitHub release](https://img.shields.io/github/release/ilita-app/ilita-app-android.svg?label=latest%20release)](https://github.com/ilita-app/ilita-app-android/releases/latest)
+[![License](https://img.shields.io/github/license/ilita-app/ilita-app-android.svg)](https://github.com/ilita-app/ilita-app-android/blob/openssl/LICENSE)
+[![Android CI](https://github.com/ilita-app/ilita-app-android/actions/workflows/android.yml/badge.svg)](https://github.com/ilita-app/ilita-app-android/actions/workflows/android.yml)
+[![Downloads](https://img.shields.io/github/downloads/ilita-app/ilita-app-android/total.svg)]()
 
 # ilita-app
 
