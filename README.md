@@ -3,7 +3,9 @@
 [![Android CI](https://github.com/PurpleI2P/i2pd-android-legacy/actions/workflows/android.yml/badge.svg)](https://github.com/PurpleI2P/i2pd-android-legacy/actions/workflows/android.yml)
 [![Downloads](https://img.shields.io/github/downloads/PurpleI2P/i2pd-android-legacy/total.svg)]()
 
-# i2pd android
+# ilita-app
+
+This is a fork of i2pd-android-legacy under another rules (monetization allowed)
 
 This repository contains Android application sources of i2pd
 
